@@ -1,5 +1,7 @@
 # SoundStrip
 
+**[下载 SoundStrip 1.1 · Download DMG](https://github.com/NY-WaKeUp/SoundStrip/releases/download/v1.1/SoundStrip-1.1.dmg)** · macOS 14.2+ · Apple silicon & Intel · [SHA-256](https://github.com/NY-WaKeUp/SoundStrip/releases/tag/v1.1)
+
 A live macOS menu bar spectrum visualizer. Choose a single color, adjust the width, and let it fold away after four seconds of silence.
 
 把 Mac 正在播放的声音显示为一排向上跳动的频谱柱。点击菜单栏即可调整颜色、宽度和灵敏度。静音 4 秒后自动缩成图标，恢复播放时再展开。
@@ -8,7 +10,17 @@ A live macOS menu bar spectrum visualizer. Choose a single color, adjust the wid
 
 ![SoundStrip 的实时预览和八种柔和配色，使用模拟频谱](preview.png)
 
-## 在 Mac 上运行
+## 安装 / Install
+
+打开 DMG，将 SoundStrip 拖入「应用程序」，推出安装盘后从「应用程序」启动。在菜单栏中使用，无需安装 Xcode。首次启动请允许系统音频访问。
+
+Open the DMG, drag SoundStrip to Applications, eject the disk image and launch the app from Applications. Look for it in the menu bar. Allow system audio access when prompted.
+
+此版本使用临时签名，未经 Apple 公证。若 macOS 拦截首次启动，请先核对上方 SHA-256，确认信任来源后参阅 [Apple 官方说明](https://support.apple.com/zh-cn/102445)。
+
+This build is ad hoc signed and has not been notarized by Apple. If macOS blocks it, verify the checksum and follow [Apple’s guidance](https://support.apple.com/102445) only if you trust the source.
+
+## 从源码构建（可选）
 
 需要 macOS 14.2 或更新版本、Swift 6 编译器和 macOS SDK。使用 Xcode 16 或更新版本，或安装对应的 Command Line Tools。无需安装第三方包。
 
